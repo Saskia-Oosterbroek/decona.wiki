@@ -9,7 +9,6 @@ Will: Demultiplex, filter for read length 800-1200 bp and quality score 10, clus
 | Command | Function | 
 | ------ | ------ |
 | -h | help | 
-| -v | version | 
 | -p | plot read length distribution histogram. Not sure what your average read length is? Try this: $ decona -p |
 | -d | demultiplex samples |
 | -q | quality score (default 10) |
