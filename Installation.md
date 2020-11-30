@@ -11,7 +11,7 @@ Decona is sensitive to installation version of dependencies. To keep things simp
 Run the following commands to unzip and install the file.
 A Conda environment will be generated containing all necessary dependencies. 
 ```sh
-$ tar xjvf decona-0.1-1.tar.bz2
+$ tar xjvf decona-0.1.2.tar.bz2
 $ ./decona/bin/install.sh
 $ conda activate decona
 ```
